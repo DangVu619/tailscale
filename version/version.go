@@ -2,10 +2,10 @@
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file.
 
-// +build !redo
+// +build !redo,!xversion
 
 // Package version provides the version that the binary was built at.
 package version
 
-const LONG = "date.20200618"
+const LONG = "date.20200622"
 const SHORT = LONG
