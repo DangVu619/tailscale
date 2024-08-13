@@ -13,8 +13,7 @@
         "github.com/gokrazy/serial-busybox",
         "github.com/gokrazy/breakglass",
         "tailscale.com/cmd/tailscale",
-        "tailscale.com/cmd/tailscaled",
-        "tailscale.com/cmd/tta"
+        "tailscale.com/cmd/tailscaled"
     ],
     "PackageConfig": {
         "github.com/gokrazy/breakglass": {
